@@ -8,9 +8,9 @@ task wrapper(type: Wrapper) {
 
 configure(allprojects.findAll()) {
     if (it.name.equals("CompendiumNG-parent")) {
-        version = '2.1.5-SNAPSHOT'
+        version = '2.1.5-fork1'
     }  else if (it.name.equals('application')) {
-	    version = '2.1.5-SNAPSHOT'
+	    version = '2.1.5-fork1'
 	    apply plugin: 'application'
 	    apply plugin: 'izpack'
         mainClassName = "com.compendium.ProjectCompendium"
@@ -46,9 +46,9 @@ configure(allprojects.findAll()) {
         build.dependsOn izPackCreateInstaller
 
    } else if (it.name.equals(':ROOT')) {
-       version = '2.1.5-SNAPSHOT'
+       version = '2.1.5-fork1'
    } else if (it.name.equals('website')) {
-	   version = '2.1.5-SNAPSHOT'
+	   version = '2.1.5-fork1'
    } else {
 	println "unknown module found $it.name"
 	version = "0.0.0-SNAPSHOT"
