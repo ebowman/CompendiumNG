@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutomatedInstallation langpack="eng">
+<com.izforge.izpack.panels.HTMLInfoPanel id="readme"/>
+<com.izforge.izpack.panels.LicencePanel id="UNKNOWN (1)"/>
+<com.izforge.izpack.panels.TargetPanel id="UNKNOWN (2)">
+<installpath>@INSTALL_PATH@</installpath>
+</com.izforge.izpack.panels.TargetPanel>
+<com.izforge.izpack.panels.PacksPanel id="UNKNOWN (3)">
+<pack index="0" name="Core" selected="true"/>
+<pack index="1" name="OS Shortcuts" selected="true"/>
+</com.izforge.izpack.panels.PacksPanel>
+<com.izforge.izpack.panels.ShortcutPanel id="UNKNOWN (4)"/>
+<com.izforge.izpack.panels.InstallPanel id="UNKNOWN (5)"/>
+<com.izforge.izpack.panels.FinishPanel id="UNKNOWN (6)"/>
+</AutomatedInstallation>
